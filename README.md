@@ -4,14 +4,9 @@
 
 
 We understand that validating the model architecture and training process is crucial for peer review.
-Therefore, we provide:
-* Feature extraction code (feature-pre.py)
-* Pretraining code (pretrain.py)
-* Edge-side code (edge.py)
-* Cloud training code (clould.py)
+Therefore, we provide the relevant code
 
 The specific hyperparameters have been indicated in the paper.
-
 
 
 ## Environment Setup
