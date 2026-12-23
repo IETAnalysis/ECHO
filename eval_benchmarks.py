@@ -1,5 +1,3 @@
-"""Benchmark evaluation suite for ECHO (Tables IV-XI, Q6 matched-FRR, Q7 splits, Q8 calibrators)."""
-
 import argparse
 import glob
 import os
