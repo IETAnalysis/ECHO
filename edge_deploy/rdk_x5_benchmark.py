@@ -1,5 +1,3 @@
-"""Edge latency/throughput benchmark (Q4) and impaired-backhaul transfer harness (Q5)."""
-
 import argparse
 import hashlib
 import io
